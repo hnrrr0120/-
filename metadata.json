@@ -1,0 +1,6 @@
+{
+  "name": "善意雷达",
+  "description": "让需求被看见，让善意找到回应。连接社会真实需求与公众时间、技能和资源的公益参与微信小程序原型。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
